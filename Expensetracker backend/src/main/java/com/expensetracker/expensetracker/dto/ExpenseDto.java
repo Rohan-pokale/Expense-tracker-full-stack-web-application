@@ -9,10 +9,8 @@ import java.time.LocalDate;
 @AllArgsConstructor
 public class ExpenseDto {
 
-    private Long id;
     private String title;
     private double amount;
-    private LocalDate date;
     private Long categoryId;
     private String categoryName;
 }

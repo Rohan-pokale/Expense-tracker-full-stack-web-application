@@ -16,7 +16,7 @@ public class Expense {
 
     private String title;
     private double amount;
-    private LocalDate date;
+    private LocalDate date=LocalDate.now();
 
     @ManyToOne
     @JoinColumn(name = "category_id")
